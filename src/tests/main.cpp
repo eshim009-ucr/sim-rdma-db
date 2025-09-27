@@ -1,7 +1,5 @@
 #include "tests.hpp"
-extern "C" {
 #include "../core/operations.h"
-};
 #include <iostream>
 
 

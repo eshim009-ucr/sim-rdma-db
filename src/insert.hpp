@@ -3,9 +3,7 @@
 
 
 #include "types.hpp"
-extern "C" {
 #include "core/node.h"
-};
 #ifdef HLS
 #include <hls_stream.h>
 #endif

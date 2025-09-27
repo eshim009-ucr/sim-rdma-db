@@ -2,9 +2,7 @@
 #define TYPES_HPP
 
 
-extern "C" {
 #include "core/types.h"
-};
 #ifdef HLS
 #include <ap_axi_sdata.h>
 

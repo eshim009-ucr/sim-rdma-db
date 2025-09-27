@@ -2,9 +2,7 @@
 #include "../../krnl.hpp"
 #include "../../ramstream.hpp"
 #include "../test-helpers.hpp"
-extern "C" {
 #include "../../core/memory.h"
-};
 #include <iostream>
 #include <cstdint>
 

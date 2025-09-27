@@ -1,7 +1,5 @@
 #include "insert.hpp"
-extern "C" {
 #include "core/insert.h"
-};
 #include <iostream>
 
 

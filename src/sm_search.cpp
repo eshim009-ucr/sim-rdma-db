@@ -1,7 +1,5 @@
 #include "search.hpp"
-extern "C" {
 #include "core/search.h"
-};
 
 
 void sm_search(

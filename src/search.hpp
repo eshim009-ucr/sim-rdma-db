@@ -2,9 +2,7 @@
 #define SEARCH_HPP
 
 
-extern "C" {
 #include "core/node.h"
-};
 #ifdef HLS
 #include <hls_stream.h>
 #endif

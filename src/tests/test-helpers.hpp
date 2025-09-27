@@ -2,9 +2,7 @@
 #define TEST_HELPERS_HPP
 
 
-extern "C" {
 #include "../core/node.h"
-};
 #include <cstddef>
 
 

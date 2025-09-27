@@ -1,9 +1,7 @@
 #include "host.h"
 #include "src/operations.hpp"
 #include <vector>
-extern "C" {
 #include "src/core/io.h"
-};
 
 
 bool check_inserted_leaves(Node const *memory) {
